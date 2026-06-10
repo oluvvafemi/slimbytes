@@ -1,0 +1,157 @@
+<section class="border-b border-line">
+  <div class="mx-auto max-w-6xl px-5 pt-12 md:pt-20">
+    <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium uppercase tracking-[0.18em] text-muted">
+      <span><%= t("hero.kicker") %></span>
+      <span class="flex items-center gap-2">
+        <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent"></span>
+        <%= t("hero.availability") %>
+      </span>
+    </div>
+
+    <h1 class="font-display mt-9 max-w-5xl text-[clamp(2.9rem,8.5vw,7.5rem)] font-semibold leading-[0.98] tracking-tight">
+      <%= t("hero.title_pre") %> <em class="font-accent italic font-normal text-accent"><%= t("hero.title_accent") %></em> <%= t("hero.title_post") %><span class="text-accent">.</span>
+    </h1>
+
+    <div class="mt-8 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
+      <p class="max-w-md text-lg leading-relaxed text-muted"><%= t("hero.subtitle") %></p>
+      <div class="flex flex-wrap items-center gap-6">
+        <a href="#contact" class="rounded-full bg-accent px-7 py-3.5 font-medium text-white transition-colors hover:bg-ink"><%= t("hero.cta_primary") %></a>
+        <a href="#work" class="border-b-2 border-ink pb-0.5 font-medium transition-colors hover:border-accent hover:text-accent"><%= t("hero.cta_secondary") %></a>
+      </div>
+    </div>
+
+    <dl class="mt-14 grid border-t border-line sm:grid-cols-3">
+      <% t("hero.stats").each_with_index do |stat, i| %>
+        <div class="border-b border-line py-5 sm:border-b-0 <%= "sm:border-l sm:pl-8" if i.positive? %>">
+          <dt class="sr-only"><%= stat[:label] %></dt>
+          <dd>
+            <span class="font-display block text-3xl font-semibold"><%= stat[:value] %></span>
+            <span class="mt-1 block text-sm text-muted"><%= stat[:label] %></span>
+          </dd>
+        </div>
+      <% end %>
+    </dl>
+  </div>
+</section>
+
+<div class="overflow-hidden border-b border-line py-4" aria-hidden="true">
+  <div class="marquee-track items-center">
+    <% 2.times do %>
+      <% t("marquee.items").each do |item| %>
+        <span class="px-5 text-sm font-medium uppercase tracking-[0.18em] text-muted"><%= item %></span>
+        <span class="text-accent">&#9670;</span>
+      <% end %>
+    <% end %>
+  </div>
+</div>
+
+<section id="work" class="scroll-mt-20 py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="reveal flex items-end justify-between" data-controller="reveal">
+      <div>
+        <h2 class="font-display text-4xl font-semibold tracking-tight md:text-5xl"><%= t("work.heading") %><span class="text-accent">.</span></h2>
+        <p class="mt-4 max-w-xl text-muted"><%= t("work.lead") %></p>
+      </div>
+      <span class="font-display hidden text-sm text-muted md:block">01 — <%= format("%02d", t("work.items").size) %></span>
+    </div>
+
+    <div class="mt-14 grid gap-x-10 gap-y-16 md:grid-cols-12">
+      <% t("work.items").each_with_index do |item, i| %>
+        <article class="reveal group <%= i.even? ? "md:col-span-7" : "md:col-span-5 md:mt-24" %>" data-controller="reveal">
+          <% tile = capture do %>
+            <div class="relative flex aspect-[4/3] items-center justify-center overflow-hidden <%= i.even? ? "bg-ink" : "bg-accent-soft" %>">
+              <span class="font-display text-7xl font-semibold tracking-tight transition-transform duration-500 group-hover:scale-110 <%= i.even? ? "text-paper" : "text-accent" %>">
+                <%= item[:monogram] %><span class="text-accent">.</span>
+              </span>
+              <span class="font-display absolute left-5 top-4 text-xs <%= i.even? ? "text-paper/50" : "text-accent/60" %>"><%= format("%02d", i + 1) %></span>
+            </div>
+          <% end %>
+          <% if item[:url] %>
+            <%= link_to tile, item[:url], target: "_blank", rel: "noopener" %>
+          <% else %>
+            <%= tile %>
+          <% end %>
+          <div class="mt-6 flex items-baseline justify-between gap-4">
+            <h3 class="font-display text-2xl font-semibold"><%= item[:name] %></h3>
+            <% if item[:url] %>
+              <a href="<%= item[:url] %>" target="_blank" rel="noopener" class="shrink-0 text-sm font-medium text-muted transition-colors hover:text-accent"><%= t("work.visit") %> &nearr;</a>
+            <% end %>
+          </div>
+          <p class="mt-1 text-xs font-medium uppercase tracking-[0.15em] text-muted"><%= item[:tags] %></p>
+          <p class="mt-3 max-w-md leading-relaxed text-muted"><%= item[:body] %></p>
+        </article>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="scroll-mt-20 border-t border-line py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="reveal" data-controller="reveal">
+      <h2 class="font-display text-4xl font-semibold tracking-tight md:text-5xl"><%= t("services.heading") %><span class="text-accent">.</span></h2>
+      <p class="mt-4 max-w-xl text-muted"><%= t("services.lead") %></p>
+    </div>
+    <ol class="mt-14">
+      <% t("services.items").each_with_index do |item, i| %>
+        <li class="reveal group grid gap-3 border-t border-line py-9 transition-colors md:grid-cols-12 md:items-baseline md:gap-6 <%= "border-b" if i == t("services.items").size - 1 %>" data-controller="reveal">
+          <span class="font-display text-sm font-semibold text-accent md:col-span-1"><%= format("%02d", i + 1) %></span>
+          <h3 class="font-display text-2xl font-semibold tracking-tight transition-colors group-hover:text-accent md:col-span-4 md:text-3xl"><%= item[:title] %></h3>
+          <p class="leading-relaxed text-muted md:col-span-7"><%= item[:body] %></p>
+        </li>
+      <% end %>
+    </ol>
+  </div>
+</section>
+
+<section class="py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-5">
+    <h2 class="font-display reveal text-4xl font-semibold tracking-tight md:text-5xl" data-controller="reveal"><%= t("process.heading") %><span class="text-accent">.</span></h2>
+    <div class="mt-14 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
+      <% t("process.steps").each_with_index do |step, i| %>
+        <div class="reveal border-t-2 border-ink pt-5" data-controller="reveal">
+          <p class="font-display text-sm font-semibold text-accent"><%= format("%02d", i + 1) %></p>
+          <h3 class="font-display mt-2 text-xl font-semibold"><%= step[:title] %></h3>
+          <p class="mt-3 text-sm leading-relaxed text-muted"><%= step[:body] %></p>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="scroll-mt-20 bg-ink text-paper">
+  <div class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+    <div class="grid gap-12 md:grid-cols-2">
+      <div class="reveal" data-controller="reveal">
+        <h2 class="font-display text-4xl font-semibold tracking-tight md:text-5xl"><%= t("about.heading") %><span class="text-accent">.</span></h2>
+        <p class="mt-6 leading-relaxed text-paper/70"><%= t("about.body_1") %></p>
+        <p class="mt-4 leading-relaxed text-paper/70"><%= t("about.body_2") %></p>
+      </div>
+      <dl class="reveal self-center divide-y divide-line-dark" data-controller="reveal">
+        <% t("about.facts").each do |fact| %>
+          <div class="flex items-baseline justify-between gap-6 py-6">
+            <dt class="text-sm text-paper/50"><%= fact[:label] %></dt>
+            <dd class="text-right text-sm font-medium text-paper"><%= fact[:value] %></dd>
+          </div>
+        <% end %>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="scroll-mt-20 py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="grid gap-14 md:grid-cols-2">
+      <div class="reveal" data-controller="reveal">
+        <h2 class="font-display text-4xl font-semibold tracking-tight md:text-5xl"><%= t("contact.heading") %><span class="text-accent">.</span></h2>
+        <p class="mt-6 max-w-md text-lg leading-relaxed text-muted"><%= t("contact.lead") %></p>
+        <p class="mt-8 text-sm text-muted">
+          <%= t("contact.email_label") %>
+          <a href="mailto:info@slimbytes.nl" class="font-medium text-ink underline decoration-accent decoration-2 underline-offset-4 transition-colors hover:text-accent">info@slimbytes.nl</a>
+        </p>
+      </div>
+      <div class="reveal" data-controller="reveal">
+        <%= render "contact_messages/form", contact_message: @contact_message %>
+      </div>
+    </div>
+  </div>
+</section>

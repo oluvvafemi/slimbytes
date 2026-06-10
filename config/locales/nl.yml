@@ -1,0 +1,116 @@
+# Draft translation — have a native speaker (André) review before launch.
+nl:
+  meta:
+    title: "Slimbytes — Webstudio voor websites, webapplicaties & e-commerce"
+    description: "Slimbytes is een senior webstudio in de regio Amsterdam. Wij ontwerpen en bouwen websites, Ruby on Rails-applicaties en webshops die net zo hard werken als jij."
+
+  nav:
+    work: "Werk"
+    services: "Diensten"
+    about: "Over ons"
+    contact: "Contact"
+
+  hero:
+    kicker: "Webstudio · regio Schiphol"
+    availability: "Ruimte voor nieuwe projecten"
+    title_pre: "Websites die net zo"
+    title_accent: "hard"
+    title_post: "werken als jij"
+    subtitle: "Ontwerp, ontwikkeling en e-commerce voor bedrijven die meer uit het web willen halen. Een senior team, twintig jaar vakmanschap, één vast aanspreekpunt."
+    cta_primary: "Start een project"
+    cta_secondary: "Bekijk ons werk"
+    stats:
+      - value: "20+"
+        label: "jaar vakmanschap in elke build"
+      - value: "Senior"
+        label: "team — geen juniors op jouw project"
+      - value: "NL"
+        label: "gevestigd, overal inzetbaar"
+
+  marquee:
+    items:
+      - "Websites"
+      - "Webapplicaties"
+      - "E-commerce"
+      - "Design & branding"
+      - "Ruby on Rails"
+      - "Hotwire"
+
+  services:
+    heading: "Wat we bouwen"
+    lead: "Van een scherpe bedrijfswebsite tot een volledig product — ontworpen, gebouwd en gelanceerd door hetzelfde compacte team."
+    items:
+      - title: "Websites"
+        body: "Snel, vindbaar en gebouwd om te converteren. Eigen ontwerp, schone code en content die vertelt wat je écht doet."
+      - title: "Webapplicaties"
+        body: "Maatwerkapplicaties op basis van Ruby on Rails — dashboards, portalen en interne tools die passen bij jouw proces."
+      - title: "E-commerce"
+        body: "Webshops waar klanten graag kopen en die makkelijk te beheren zijn. Catalogus, checkout, betalingen en alle techniek erachter."
+      - title: "Design & branding"
+        body: "Logo's, visuele identiteit en interface-ontwerp. Het ziet er goed uit, omdat er goed uitzien onderdeel is van goed werken."
+
+  work:
+    heading: "Uitgelicht werk"
+    lead: "Een paar projecten waar we trots op zijn."
+    visit: "Bekijk live"
+    items:
+      - name: "MatchConnector"
+        monogram: "MC"
+        tags: "Product · Ruby on Rails · EN/NL"
+        body: "Platform voor talent- en teamontwikkeling op basis van gevalideerde ODC-metingen. Volledige build: marketingsite en webapplicatie."
+        url: "https://matchconnector.world/"
+      - name: "Aerdata"
+        monogram: "AD"
+        tags: "Website · Design"
+        body: "Bedrijfswebsite voor een luchtvaartdataspecialist in de Schipholregio."
+
+  process:
+    heading: "Zo werken we"
+    steps:
+      - title: "Luisteren"
+        body: "We beginnen bij jouw doelen, niet bij onze gereedschapskist. Een kort gesprek, de juiste vragen, een heldere scope."
+      - title: "Ontwerpen"
+        body: "Structuur en visuals waar je vroeg op kunt reageren — vóórdat er iets kostbaars gebouwd wordt."
+      - title: "Bouwen"
+        body: "Korte iteraties, werkende software om door te klikken, geen maanden radiostilte."
+      - title: "Lanceren & beheer"
+        body: "We zetten het live, meten en houden het gezond. Je weet altijd wie je moet bellen."
+
+  about:
+    heading: "Een studio, gebouwd op twintig jaar vakmanschap"
+    body_1: "Slimbytes begon als eenmansstudio en groeide uit tot een zorgvuldig samengesteld team van senior specialisten in design, Ruby on Rails-ontwikkeling en e-commerce."
+    body_2: "Klanten krijgen het beste van twee werelden: de persoonlijke aandacht van een kleine studio en de slagkracht van een echt team. Eén aanspreekpunt, volledige verantwoordelijkheid, geen overdracht aan vreemden."
+    facts:
+      - label: "Gevestigd in"
+        value: "Haarlemmermeer, regio Schiphol"
+      - label: "Werkgebied"
+        value: "Heel Nederland en remote"
+      - label: "Stack"
+        value: "Ruby on Rails · Hotwire · WordPress"
+
+  contact:
+    heading: "Vertel ons over je project"
+    lead: "Een ruw idee is genoeg — we helpen je het aan te scherpen. Je hoort binnen één werkdag van ons."
+    email_label: "Liever mailen?"
+    form:
+      name: "Naam"
+      email: "E-mail"
+      company: "Bedrijf (optioneel)"
+      message: "Wat wil je laten bouwen?"
+      submit: "Verstuur bericht"
+    success_heading: "Bericht verzonden"
+    success_body: "Bedankt voor je bericht — we nemen binnen één werkdag contact met je op."
+
+  footer:
+    tagline: "Websites, webapplicaties & e-commerce."
+    location: "Haarlemmermeer, Nederland"
+
+  activerecord:
+    models:
+      contact_message: "Bericht"
+    attributes:
+      contact_message:
+        name: "Naam"
+        email: "E-mail"
+        company: "Bedrijf"
+        message: "Bericht"
