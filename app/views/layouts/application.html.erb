@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="<%= I18n.locale %>">
+  <head>
+    <title><%= content_for(:title) || t("meta.title") %></title>
+    <meta name="description" content="<%= t("meta.description") %>">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta property="og:title" content="<%= t("meta.title") %>">
+    <meta property="og:description" content="<%= t("meta.description") %>">
+    <meta property="og:type" content="website">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=Inter:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body class="bg-paper text-ink font-sans antialiased">
+    <header class="sticky top-0 z-50 border-b border-line bg-paper/90 backdrop-blur" data-controller="mobile-menu">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+        <a href="<%= root_path %>" class="font-display text-xl font-semibold tracking-tight">slimbytes<span class="text-accent">.</span></a>
+
+        <nav class="hidden items-center gap-8 text-sm font-medium md:flex">
+          <a href="#work" class="text-muted transition-colors hover:text-ink"><%= t("nav.work") %></a>
+          <a href="#services" class="text-muted transition-colors hover:text-ink"><%= t("nav.services") %></a>
+          <a href="#about" class="text-muted transition-colors hover:text-ink"><%= t("nav.about") %></a>
+          <a href="#contact" class="rounded-full border border-ink px-5 py-2 transition-colors hover:bg-ink hover:text-paper"><%= t("nav.contact") %></a>
+          <span class="text-xs text-muted">
+            <%= link_to "EN", root_path(locale: nil), class: "#{'font-semibold text-ink' if I18n.locale == :en} hover:text-ink" %>
+            /
+            <%= link_to "NL", root_path(locale: :nl), class: "#{'font-semibold text-ink' if I18n.locale == :nl} hover:text-ink" %>
+          </span>
+        </nav>
+
+        <button type="button" class="md:hidden" data-action="mobile-menu#toggle" aria-label="Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="hidden border-t border-line px-5 py-4 md:hidden" data-mobile-menu-target="panel">
+        <div class="flex flex-col gap-4 text-sm font-medium">
+          <a href="#work" data-action="mobile-menu#close"><%= t("nav.work") %></a>
+          <a href="#services" data-action="mobile-menu#close"><%= t("nav.services") %></a>
+          <a href="#about" data-action="mobile-menu#close"><%= t("nav.about") %></a>
+          <a href="#contact" data-action="mobile-menu#close"><%= t("nav.contact") %></a>
+          <span class="text-xs text-muted">
+            <%= link_to "EN", root_path(locale: nil) %> / <%= link_to "NL", root_path(locale: :nl) %>
+          </span>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <%= yield %>
+    </main>
+
+    <footer class="overflow-hidden bg-ink text-paper">
+      <div class="mx-auto max-w-6xl px-5 pt-16">
+        <div class="flex flex-col gap-10 border-b border-line-dark pb-12 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="font-display text-2xl font-semibold tracking-tight">slimbytes<span class="text-accent">.</span></p>
+            <p class="mt-2 text-sm text-paper/60"><%= t("footer.tagline") %></p>
+          </div>
+          <div class="text-sm text-paper/60">
+            <p><a href="mailto:info@slimbytes.nl" class="transition-colors hover:text-paper">info@slimbytes.nl</a></p>
+            <p class="mt-1"><%= t("footer.location") %></p>
+          </div>
+          <p class="text-xs text-paper/40">© <%= Date.current.year %> Slimbytes · KvK 00000000</p>
+        </div>
+        <p aria-hidden="true" class="font-display pointer-events-none -mb-[0.24em] mt-4 select-none whitespace-nowrap text-[19vw] font-semibold leading-none text-paper/[0.07]">slimbytes.</p>
+      </div>
+    </footer>
+  </body>
+</html>

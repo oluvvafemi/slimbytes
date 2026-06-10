@@ -1,0 +1,115 @@
+en:
+  meta:
+    title: "Slimbytes — Web studio for websites, web apps & e-commerce"
+    description: "Slimbytes is a senior web studio near Amsterdam. We design and build websites, Ruby on Rails applications and online shops that work as hard as you do."
+
+  nav:
+    work: "Work"
+    services: "Services"
+    about: "About"
+    contact: "Contact"
+
+  hero:
+    kicker: "Web studio · Schiphol region"
+    availability: "Taking on new projects"
+    title_pre: "Websites that work as"
+    title_accent: "hard"
+    title_post: "as you do"
+    subtitle: "Design, development and e-commerce for businesses that want more from the web. A senior team, twenty years of craft, one accountable point of contact."
+    cta_primary: "Start a project"
+    cta_secondary: "See our work"
+    stats:
+      - value: "20+"
+        label: "years of craft behind every build"
+      - value: "Senior"
+        label: "team — no juniors on your project"
+      - value: "NL"
+        label: "based, working everywhere"
+
+  marquee:
+    items:
+      - "Websites"
+      - "Web applications"
+      - "E-commerce"
+      - "Design & branding"
+      - "Ruby on Rails"
+      - "Hotwire"
+
+  services:
+    heading: "What we build"
+    lead: "From a sharp brochure site to a full product — designed, built and launched by the same small team."
+    items:
+      - title: "Websites"
+        body: "Fast, findable and built to convert. Custom design, clean code and content that says what you actually do."
+      - title: "Web applications"
+        body: "Tailor-made applications built on Ruby on Rails — dashboards, portals and internal tools that fit your process instead of fighting it."
+      - title: "E-commerce"
+        body: "Shops that are pleasant to buy from and easy to run. Catalogue, checkout, payments and the boring-but-vital plumbing behind them."
+      - title: "Design & branding"
+        body: "Logos, visual identity and interface design. The work looks good because looking good is part of working well."
+
+  work:
+    heading: "Selected work"
+    lead: "A few projects we're proud of."
+    visit: "View live"
+    items:
+      - name: "MatchConnector"
+        monogram: "MC"
+        tags: "Product · Ruby on Rails · EN/NL"
+        body: "Talent and team-development platform built on validated ODC measurements. Full build: marketing site and web application."
+        url: "https://matchconnector.world/en/"
+      - name: "Aerdata"
+        monogram: "AD"
+        tags: "Website · Design"
+        body: "Corporate website for an aviation data specialist in the Schiphol region."
+
+  process:
+    heading: "How we work"
+    steps:
+      - title: "Listen"
+        body: "We start with your goals, not our toolbox. A short call, the right questions, a clear scope."
+      - title: "Design"
+        body: "Structure and visuals you can react to early — before anything expensive is built."
+      - title: "Build"
+        body: "Short iterations, working software you can click through, no months of silence."
+      - title: "Launch & care"
+        body: "We ship it, measure it and keep it healthy. You always know who to call."
+
+  about:
+    heading: "A studio, built on twenty years of craft"
+    body_1: "Slimbytes started as a one-person studio and grew into a hand-picked team of senior specialists in design, Ruby on Rails engineering and e-commerce."
+    body_2: "Clients get the best of both: the personal attention of a small studio and the bench strength of a real team. One point of contact, full accountability, no hand-offs to strangers."
+    facts:
+      - label: "Based in"
+        value: "Haarlemmermeer, Schiphol region"
+      - label: "Working"
+        value: "Across the Netherlands and remote"
+      - label: "Stack"
+        value: "Ruby on Rails · Hotwire · WordPress"
+
+  contact:
+    heading: "Tell us about your project"
+    lead: "A rough idea is enough — we'll help you sharpen it. You'll hear back within one working day."
+    email_label: "Prefer email?"
+    form:
+      name: "Name"
+      email: "Email"
+      company: "Company (optional)"
+      message: "What are you looking to build?"
+      submit: "Send message"
+    success_heading: "Message sent"
+    success_body: "Thanks for reaching out — we'll get back to you within one working day."
+
+  footer:
+    tagline: "Websites, web applications & e-commerce."
+    location: "Haarlemmermeer, the Netherlands"
+
+  activerecord:
+    models:
+      contact_message: "Message"
+    attributes:
+      contact_message:
+        name: "Name"
+        email: "Email"
+        company: "Company"
+        message: "Message"
