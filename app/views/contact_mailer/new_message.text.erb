@@ -1,0 +1,7 @@
+New enquiry via slimbytes.nl
+
+Name:    <%= @contact_message.name %>
+Email:   <%= @contact_message.email %>
+Company: <%= @contact_message.company.presence || "—" %>
+
+<%= @contact_message.message %>
