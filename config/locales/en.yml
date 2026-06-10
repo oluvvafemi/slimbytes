@@ -1,7 +1,7 @@
 en:
   meta:
-    title: "Slimbytes — Web studio for websites, web apps & e-commerce"
-    description: "Slimbytes is a senior web studio near Amsterdam. We design and build websites, Ruby on Rails applications and online shops that work as hard as you do."
+    title: "Slimbytes — Digital studio for websites, web apps & e-commerce"
+    description: "Slimbytes is a senior remote studio building websites, Ruby on Rails applications and online shops. Founded in the Netherlands, working across Europe."
 
   nav:
     work: "Work"
@@ -10,12 +10,12 @@ en:
     contact: "Contact"
 
   hero:
-    kicker: "Web studio · Schiphol region"
+    kicker: "Digital studio · Remote across Europe"
     availability: "Taking on new projects"
-    title_pre: "Websites that work as"
+    title_pre: "Digital products that work as"
     title_accent: "hard"
     title_post: "as you do"
-    subtitle: "Design, development and e-commerce for businesses that want more from the web. A senior team, twenty years of craft, one accountable point of contact."
+    subtitle: "From marketing sites to full products: design, engineering and e-commerce for companies that want more from the web. One senior team, one accountable point of contact."
     cta_primary: "Start a project"
     cta_secondary: "See our work"
     stats:
@@ -23,8 +23,8 @@ en:
         label: "years of craft behind every build"
       - value: "Senior"
         label: "team — no juniors on your project"
-      - value: "NL"
-        label: "based, working everywhere"
+      - value: "Remote"
+        label: "team across European cities"
 
   marquee:
     items:
@@ -77,13 +77,13 @@ en:
 
   about:
     heading: "A studio, built on twenty years of craft"
-    body_1: "Slimbytes started as a one-person studio and grew into a hand-picked team of senior specialists in design, Ruby on Rails engineering and e-commerce."
+    body_1: "Slimbytes started as a one-person studio and grew into a hand-picked team of senior specialists in design, Ruby on Rails engineering and e-commerce, working remotely from cities across Europe."
     body_2: "Clients get the best of both: the personal attention of a small studio and the bench strength of a real team. One point of contact, full accountability, no hand-offs to strangers."
     facts:
-      - label: "Based in"
-        value: "Haarlemmermeer, Schiphol region"
-      - label: "Working"
-        value: "Across the Netherlands and remote"
+      - label: "Studio"
+        value: "Founded in the Netherlands"
+      - label: "Team"
+        value: "Senior specialists across Europe"
       - label: "Stack"
         value: "Ruby on Rails · Hotwire · WordPress"
 
@@ -102,7 +102,7 @@ en:
 
   footer:
     tagline: "Websites, web applications & e-commerce."
-    location: "Haarlemmermeer, the Netherlands"
+    location: "Remote-first, across Europe"
 
   activerecord:
     models:

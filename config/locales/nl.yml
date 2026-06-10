@@ -1,8 +1,8 @@
 # Draft translation — have a native speaker (André) review before launch.
 nl:
   meta:
-    title: "Slimbytes — Webstudio voor websites, webapplicaties & e-commerce"
-    description: "Slimbytes is een senior webstudio in de regio Amsterdam. Wij ontwerpen en bouwen websites, Ruby on Rails-applicaties en webshops die net zo hard werken als jij."
+    title: "Slimbytes — Digitale studio voor websites, webapps & e-commerce"
+    description: "Slimbytes is een senior remote studio die websites, Ruby on Rails-applicaties en webshops bouwt. Opgericht in Nederland, werkzaam in heel Europa."
 
   nav:
     work: "Werk"
@@ -11,12 +11,12 @@ nl:
     contact: "Contact"
 
   hero:
-    kicker: "Webstudio · regio Schiphol"
+    kicker: "Digitale studio · Remote in heel Europa"
     availability: "Ruimte voor nieuwe projecten"
-    title_pre: "Websites die net zo"
+    title_pre: "Digitale producten die net zo"
     title_accent: "hard"
     title_post: "werken als jij"
-    subtitle: "Ontwerp, ontwikkeling en e-commerce voor bedrijven die meer uit het web willen halen. Een senior team, twintig jaar vakmanschap, één vast aanspreekpunt."
+    subtitle: "Van marketingsite tot volledig product: design, engineering en e-commerce voor bedrijven die meer uit het web willen halen. Eén senior team, één vast aanspreekpunt."
     cta_primary: "Start een project"
     cta_secondary: "Bekijk ons werk"
     stats:
@@ -24,8 +24,8 @@ nl:
         label: "jaar vakmanschap in elke build"
       - value: "Senior"
         label: "team — geen juniors op jouw project"
-      - value: "NL"
-        label: "gevestigd, overal inzetbaar"
+      - value: "Remote"
+        label: "team in verschillende Europese steden"
 
   marquee:
     items:
@@ -78,13 +78,13 @@ nl:
 
   about:
     heading: "Een studio, gebouwd op twintig jaar vakmanschap"
-    body_1: "Slimbytes begon als eenmansstudio en groeide uit tot een zorgvuldig samengesteld team van senior specialisten in design, Ruby on Rails-ontwikkeling en e-commerce."
+    body_1: "Slimbytes begon als eenmansstudio en groeide uit tot een zorgvuldig samengesteld team van senior specialisten in design, Ruby on Rails-ontwikkeling en e-commerce, dat remote werkt vanuit steden in heel Europa."
     body_2: "Klanten krijgen het beste van twee werelden: de persoonlijke aandacht van een kleine studio en de slagkracht van een echt team. Eén aanspreekpunt, volledige verantwoordelijkheid, geen overdracht aan vreemden."
     facts:
-      - label: "Gevestigd in"
-        value: "Haarlemmermeer, regio Schiphol"
-      - label: "Werkgebied"
-        value: "Heel Nederland en remote"
+      - label: "Studio"
+        value: "Opgericht in Nederland"
+      - label: "Team"
+        value: "Senior specialisten in heel Europa"
       - label: "Stack"
         value: "Ruby on Rails · Hotwire · WordPress"
 
@@ -103,7 +103,7 @@ nl:
 
   footer:
     tagline: "Websites, webapplicaties & e-commerce."
-    location: "Haarlemmermeer, Nederland"
+    location: "Remote-first, in heel Europa"
 
   activerecord:
     models:
